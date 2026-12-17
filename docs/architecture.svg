@@ -1,46 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="824" viewBox="0 0 960 824" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="994" viewBox="0 0 960 994" role="img" aria-labelledby="title description">
   <title id="title">Language agent tree search alternates exploration, rollout and backpropagation with reflection after failure.</title>
   <desc id="description">Select an unvisited child or use UCT, then expand distinct actions with feedback from prior failures. Evaluate candidates and simulate a rollout in a cloned environment. Update visits and values back to the root. A failed leaf supplies a critique for the next selection. Return a verified solution or the best node at the budget limit.</desc>
-  <defs>
-    <style>
-      svg { --bg:#f8fafc; --frame:#cbd8e6; --fg:#152d48; --sub:#3b536b; --line:#59708b; --card:#fff; --end:#152d48; --on:#fff }
-      .green {color:#00786d} .blue {color:#2a5bc0} .amber {color:#b64d18} .violet {color:#6b51b8}
-      .neutral {color:var(--line)} .ink {color:var(--end)}
-      .page {fill:var(--bg)} .outline {stroke:var(--frame);stroke-width:2}
-      .line,.glyph {fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:3}
-      .return {stroke-dasharray:7 7}
-      .box {fill:var(--card);stroke:currentColor;stroke-opacity:.48;stroke-width:1.8}
-      .well {fill:currentColor;fill-opacity:.1}
-      text {font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;text-anchor:middle;font-weight:650;fill:var(--fg)}
-      .main,.title,.mini {letter-spacing:-.3px} .body {font-weight:400;fill:var(--sub)}
-      .tag,.mini {fill:currentColor} .ink .box {fill:var(--end);stroke:none}
-      .ink text {fill:var(--on)} .ink .well {fill:var(--on);fill-opacity:.13} .ink use {color:var(--on)}
-      @media (prefers-color-scheme:dark) {
-        svg {--bg:#101b2a; --frame:#334960; --fg:#f1f5fc; --sub:#c0cfe2; --line:#abbfd7; --card:#1a2b41; --end:#dceaff; --on:#10213a}
-        .green {color:#5ddccb} .blue {color:#94bbff} .amber {color:#ffaf7c} .violet {color:#c2affe}
-      }
-    </style>
-    <g id="tree" class="glyph"><path d="M24 14v10H7v9m17-9h17v9m-17-9v9"/><rect x="17" y="3" width="14" height="11" rx="3"/><rect x="2" y="33" width="10" height="10" rx="3"/><rect x="19" y="33" width="10" height="10" rx="3"/><rect x="36" y="33" width="10" height="10" rx="3"/></g>
-    <g id="branch" class="glyph"><circle cx="12" cy="8" r="5"/><circle cx="12" cy="40" r="5"/><circle cx="36" cy="8" r="5"/><path d="M12 13v22m24-22c0 21-24 3-24 22"/></g>
-    <g id="scale" class="glyph"><path d="M24 5v36m-10 1h20M6 12h36M10 12 2 29q8 10 16 0Zm28 0-8 17q8 10 16 0ZM2 29h16m12 0h16"/></g>
-    <g id="play" class="glyph"><circle cx="24" cy="24" r="20"/><path d="M19 14v20l15-10z"/></g>
-    <g id="bars" class="glyph"><path d="M7 5v36h36M15 32v-9m11 9V9m11 23V17" stroke-width="4"/></g>
-    <g id="note" class="glyph"><path d="M8 6h32v26H22L8 43ZM15 15h18M15 23h12"/></g>
-    <g id="check" class="glyph"><circle cx="24" cy="24" r="20"/><path d="m14 24 7 7 14-15"/></g>
-  </defs>
-  <rect class="page outline" x="1" y="1" width="958" height="822" rx="24"/>
-  <g class="neutral"><path d="M480 115V149" class="line"/><path d="M474 145h12l-6 10Z" fill="currentColor"/></g>
-  <g class="neutral"><path d="M480 247V281" class="line"/><path d="M474 277h12l-6 10Z" fill="currentColor"/></g>
-  <g class="neutral"><path d="M480 379V413" class="line"/><path d="M474 409h12l-6 10Z" fill="currentColor"/></g>
-  <g class="neutral"><path d="M480 511V545" class="line"/><path d="M474 541h12l-6 10Z" fill="currentColor"/></g>
-  <g class="amber"><path d="M480 643V652q0 10 -10 10H278q-10 0 -10 10V677" class="line"/><path d="M262 673h12l-6 10Z" fill="currentColor"/></g>
-  <g class="green"><path d="M480 643V652q0 10 10 10H682q10 0 10 10V677" class="line"/><path d="M686 673h12l-6 10Z" fill="currentColor"/></g>
-  <g class="amber"><path d="M70 742H48q-15 0 -15 -15V85q0 -15 15 -15H85" class="line return"/><path d="M81 64v12l11 -6Z" fill="currentColor"/><g transform="translate(33 406) rotate(-90)"><rect class="page" x="-124.19999999999999" y="-14" width="248.39999999999998" height="28" rx="10"/><text x="0" y="6" class="tag" font-size="17" >Reflect and select again</text></g></g>
-  <g class="ink"><rect class="box" x="95" y="26" width="770" height="88" rx="34"/><circle class="well" cx="141" cy="70" r="27"/><use xlink:href="#tree" transform="translate(124 53) scale(0.71)"/><text x="511" y="66" class="main" font-size="25" >Select a node</text><text x="511" y="92" class="body" font-size="19" >Start at the root. Explore unvisited children, then maximize UCT.</text></g>
-  <g class="green"><rect class="box" x="95" y="158" width="770" height="88" rx="16"/><circle class="well" cx="141" cy="202" r="27"/><use xlink:href="#branch" transform="translate(124 185) scale(0.71)"/><text x="511" y="198" class="title" font-size="23" >Expand distinct actions</text><text x="511" y="224" class="body" font-size="19" >Use critiques from failed sibling and ancestor branches.</text></g>
-  <g class="violet"><rect class="box" x="128" y="290" width="704" height="88" rx="16"/><circle class="well" cx="174" cy="334" r="27"/><use xlink:href="#scale" transform="translate(157 317) scale(0.71)"/><text x="511" y="330" class="title" font-size="23" >Evaluate each candidate</text><text x="511" y="356" class="body" font-size="19" >Combine model estimates and live environment feedback.</text></g>
-  <g class="blue"><rect class="box" x="95" y="422" width="770" height="88" rx="16"/><circle class="well" cx="141" cy="466" r="27"/><use xlink:href="#play" transform="translate(124 449) scale(0.71)"/><text x="511" y="462" class="title" font-size="23" >Simulate a rollout</text><text x="511" y="488" class="body" font-size="19" >Run a cloned environment until termination or the depth limit.</text></g>
-  <g class="green"><rect class="box" x="95" y="554" width="770" height="88" rx="16"/><circle class="well" cx="141" cy="598" r="27"/><use xlink:href="#bars" transform="translate(124 581) scale(0.71)"/><text x="511" y="594" class="title" font-size="23" >Backpropagate the outcome</text><text x="511" y="620" class="body" font-size="19" >Update visit counts and mean values along the path to the root.</text></g>
-  <g class="amber"><rect class="box" x="72" y="686" width="392" height="112" rx="16"/><circle class="well" cx="118" cy="742" r="27"/><use xlink:href="#note" transform="translate(101 725) scale(0.71)"/><text x="299" y="726" class="title" font-size="23" >Failed leaf</text><text x="299" y="752" class="body" font-size="19" >Store a critique. Return the best</text><text x="299" y="776" class="body" font-size="19" >node if the budget is spent.</text></g>
-  <g class="green"><rect class="box" x="496" y="686" width="392" height="112" rx="16"/><circle class="well" cx="542" cy="742" r="27"/><use xlink:href="#check" transform="translate(525 725) scale(0.71)"/><text x="723" y="726" class="title" font-size="23" >Verified success</text><text x="723" y="752" class="body" font-size="19" >Return the solution trajectory</text><text x="723" y="776" class="body" font-size="19" >and end the search.</text></g>
+  <style>
+    text { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; text-anchor: middle; fill: #f1f5fc; font-weight: 700; letter-spacing: -.3px; }
+    .hero { fill: currentColor; font-weight: 700; letter-spacing: -.6px; }
+    .detail { fill: #c0cfe2; font-weight: 400; letter-spacing: 0; }
+    .inverse { fill: #10213a; }
+    .label { fill: currentColor; font-weight: 600; letter-spacing: 0; }
+    .line,.glyph { fill: none; stroke: currentColor; stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
+    .return { stroke-dasharray: 8 8; }
+    .inverse.detail { fill: #253c59; }
+    .page { fill: #101b2a; } .tag {fill: currentColor;}
+  </style>
+  <rect x="1" y="1" width="958" height="992" rx="24" fill="#101b2a" stroke="#304157" stroke-width="2"/>
+  <g color="#c1d4ea"><path d="M480 115V149" class="line"/><path d="M474 145h12l-6 10Z" fill="currentColor"/></g>
+  <g color="#c1d4ea"><path d="M480 332V366" class="line"/><path d="M474 362h12l-6 10Z" fill="currentColor"/></g>
+  <g color="#c1d4ea"><path d="M480 464V498" class="line"/><path d="M474 494h12l-6 10Z" fill="currentColor"/></g>
+  <g color="#c1d4ea"><path d="M480 596V630" class="line"/><path d="M474 626h12l-6 10Z" fill="currentColor"/></g>
+  <g color="#ffad79"><path d="M480 728V737q0 10 -10 10H278q-10 0 -10 10V762" class="line"/><path d="M262 758h12l-6 10Z" fill="currentColor"/></g>
+  <g color="#57e0cb"><path d="M480 728V737q0 10 10 10H682q10 0 10 10V762" class="line"/><path d="M686 758h12l-6 10Z" fill="currentColor"/></g>
+  <g color="#ffad79"><path d="M70 869.5H48q-15 0 -15 -15V85q0 -15 15 -15H85" class="line return"/><path d="M81 64v12l11 -6Z" fill="currentColor"/><g transform="translate(33 491) rotate(-90)"><rect class="page" x="-124.19999999999999" y="-14" width="248.39999999999998" height="28" rx="10"/><text x="0" y="6" class="tag" font-size="17">Reflect and select again</text></g></g>
+  <g color="#dae8fa"><rect x="95" y="26" width="770" height="88" rx="44" fill="#dae8fa" stroke="#dae8fa" stroke-width="1.7"/><g transform="translate(122 51) scale(0.950)" stroke="#12b69e" fill="none" stroke-linecap="round" stroke-width="3.7"><path d="M3 16v8m7-15v22m7-27v32m7-23v14m7-20v26m7-18v10"/></g><text x="518" y="66" class="inverse" font-size="25.7">Select a node</text><text x="518" y="92" class="inverse detail" font-size="19.4">Start at the root. Explore unvisited children, then maximize UCT.</text></g>
+  <g color="#57e0cb"><g transform="translate(345 239) scale(1.1250)" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 40H80C118 40 120 12 152 12H188M81 40C118 40 120 68 152 68H188" stroke-width="4"/><path d="M80 40H188" stroke-dasharray="4 5"/><circle cx="81" cy="40" r="10" fill="#101b2a"/><circle cx="81" cy="40" r="5" fill="currentColor" stroke="none"/><rect x="188" y="5" width="38" height="14" rx="6" fill="currentColor" fill-opacity=".1"/><rect x="188" y="33" width="38" height="14" rx="6" fill="currentColor" fill-opacity=".1"/><rect x="188" y="61" width="38" height="14" rx="6" fill="currentColor" fill-opacity=".1"/></g></g><text x="480" y="194" class="hero" font-size="26">Expand distinct actions</text><text x="480" y="220" class="detail" font-size="19.4">Use critiques from failed sibling and ancestor branches.</text></g>
+  <g color="#c1d4ea"><rect x="128" y="375" width="704" height="88" rx="15" fill="#203249" stroke="#849db9" stroke-width="1.7"/><g transform="translate(146 403.67) scale(0.3833)" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 40H228" stroke-opacity=".45"/><circle cx="34" cy="40" r="18" fill="#101b2a"/><path d="M26 40l6 6 11-13" stroke-width="3"/><circle cx="120" cy="40" r="18" fill="#101b2a"/><path d="M112 40l6 6 11-13" stroke-width="3"/><circle cx="206" cy="40" r="18" fill="#101b2a"/><path d="M198 40l6 6 11-13" stroke-width="3"/></g></g><text x="521" y="415" class="main" font-size="23.7">Evaluate each candidate</text><text x="521" y="441" class="detail" font-size="19.4">Combine model estimates and live environment feedback.</text></g>
+  <g color="#8eb5ff"><rect x="95" y="507" width="770" height="88" rx="15" fill="#192e50" stroke="#466a9d" stroke-width="1.7"/><text x="480" y="547" class="main" font-size="23.7">Simulate a rollout</text><text x="480" y="573" class="detail" font-size="19.4">Run a cloned environment until termination or the depth limit.</text></g>
+  <g color="#57e0cb"><rect x="95" y="639" width="770" height="88" rx="15" fill="#103633" stroke="#347d74" stroke-width="1.7"/><text x="480" y="679" class="main" font-size="23.7">Backpropagate the outcome</text><text x="480" y="705" class="detail" font-size="19.4">Update visit counts and mean values along the path to the root.</text></g>
+  <g color="#ffad79"><g transform="translate(133 876) scale(1.1250)" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="25" y="6" width="166" height="47" rx="6" fill="#101b2a"/><rect x="37" y="16" width="166" height="47" rx="6" fill="#101b2a"/><rect x="49" y="26" width="166" height="47" rx="6" fill="#101b2a"/><path d="M65 39h69" stroke-width="3" opacity="1.0"/><path d="M65 49h107" stroke-width="3" opacity="0.8"/><path d="M65 59h92" stroke-width="3" opacity="0.6"/><circle cx="194" cy="41" r="6" fill="#101b2a"/></g></g><text x="268" y="807" class="hero" font-size="26">Failed leaf</text><text x="268" y="833" class="detail" font-size="19.4">Store a critique. Return the best</text><text x="268" y="857" class="detail" font-size="19.4">node if the budget is spent.</text></g>
+  <g color="#8eb5ff"><g transform="translate(557 876) scale(1.1250)" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 40H228" stroke-opacity=".45"/><circle cx="34" cy="40" r="18" fill="#101b2a"/><path d="M26 40l6 6 11-13" stroke-width="3"/><circle cx="120" cy="40" r="18" fill="#101b2a"/><path d="M112 40l6 6 11-13" stroke-width="3"/><circle cx="206" cy="40" r="18" fill="#101b2a"/><path d="M198 40l6 6 11-13" stroke-width="3"/></g></g><text x="692" y="807" class="hero" font-size="26">Verified success</text><text x="692" y="833" class="detail" font-size="19.4">Return the solution trajectory</text><text x="692" y="857" class="detail" font-size="19.4">and end the search.</text></g>
 </svg>
